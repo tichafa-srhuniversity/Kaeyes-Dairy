@@ -4,7 +4,7 @@ An SAP CAP (Node.js) app for tracking products, customers and orders.
 
 Features
 - OData service for Products, Customers and Orders
-- New orders reduce stock
+- Creating, editing and deleting orders keeps stock accurate
 - Orders exceeding available stock are rejected
 
 Run locally
